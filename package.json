@@ -1,0 +1,73 @@
+{
+  "name": "@webship-js/react-router-steps",
+  "version": "2.0.0",
+  "description": "Cucumber step definitions for apps built with React Router in framework mode (the successor of Remix), a pack for webship-js (Playwright and Cucumber): hydration and client-side navigation, active and pending links, loaders and their pending states, forms and actions with their validation errors and redirects, fetchers and optimistic changes, search forms that keep the address in step, one-time messages, the error pages (404 and 500, development details absent in production), pre-rendered pages and a login with a cookie session, each step waiting on the router's own state, never on a clock.",
+  "main": "tests/step-definitions/react-router-helpers.js",
+  "files": [
+    "tests/step-definitions/",
+    "tests/features/",
+    "README.md",
+    "LICENSE",
+    "assets/logo.svg",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "cucumber-js --config cucumber.js",
+    "test:dry": "cucumber-js --config cucumber.js --dry-run",
+    "test:examples": "node tests/check-examples.js",
+    "test:paths": "node tests/check-paths.js",
+    "test:must-fail": "node tests/check-must-fail.js",
+    "test:chromium": "BROWSER=chromium cucumber-js --config cucumber.js",
+    "test:firefox": "BROWSER=firefox cucumber-js --config cucumber.js",
+    "test:webkit": "BROWSER=webkit cucumber-js --config cucumber.js",
+    "test:headed": "HEADLESS=false cucumber-js --config cucumber.js",
+    "generate-reports": "generate-reports",
+    "test:fast": "SLOW_MO=0 cucumber-js --config cucumber.js"
+  },
+  "keywords": [
+    "webship-js",
+    "react-router",
+    "remix",
+    "framework-mode",
+    "loaders",
+    "actions",
+    "hydration",
+    "cucumber",
+    "cucumber-js",
+    "playwright",
+    "bdd",
+    "gherkin",
+    "step-definitions",
+    "e2e-testing"
+  ],
+  "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webship/react-router-steps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webship/react-router-steps/issues"
+  },
+  "homepage": "https://github.com/webship/react-router-steps#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">= 24.0"
+  },
+  "peerDependencies": {
+    "webship-js": "^2.0.21"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0",
+    "webship-js": "^2.0.21"
+  },
+  "overrides": {
+    "@cucumber/cucumber": "^12"
+  }
+}
