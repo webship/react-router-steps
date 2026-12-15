@@ -6,8 +6,11 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-15
+
 ### Added
 
 - feat: [#1](https://github.com/webship/react-router-steps/issues/1) Add step definitions for apps built with the framework mode of React Router ([#2](https://github.com/webship/react-router-steps/pull/2))
 
-[Unreleased]: https://github.com/webship/react-router-steps/commits/2.0.x
+[Unreleased]: https://github.com/webship/react-router-steps/compare/v2.0.0...2.0.x
+[2.0.0]: https://github.com/webship/react-router-steps/releases/tag/v2.0.0
