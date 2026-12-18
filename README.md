@@ -4,6 +4,10 @@
 
 [![Test](https://github.com/webship/react-router-steps/actions/workflows/test.yml/badge.svg)](https://github.com/webship/react-router-steps/actions/workflows/test.yml)
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/react-router-steps) · [GitHub](https://github.com/webship/react-router-steps) · [Issues](https://github.com/webship/react-router-steps/issues) · [Changelog](https://github.com/webship/react-router-steps/blob/2.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-js/2.0.x/react-router-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing apps built with the framework mode of React Router (the successor of Remix)
 with [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built on Playwright and
 Cucumber-js. A framework ships no fixed screens, so the pack covers what every app of it shares, on the current
@@ -161,6 +165,16 @@ LAUNCH_URL=https://rrsite.ddev.site npx cucumber-js            # the Workspace's
 npx cucumber-js tests/features/navigation.feature               # one feature
 CUCUMBER_TAGS=@critical npx cucumber-js                         # one tag
 ```
+
+## Install
+
+```bash
+npm install --save-dev webship-js @webship-js/react-router-steps
+```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-react-router`](https://webship.co/docs/webship-workspace/1.0.x/plugins/react-router) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-react-router#install).
 
 ## Steps
 
